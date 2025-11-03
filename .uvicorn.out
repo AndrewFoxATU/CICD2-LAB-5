@@ -1,0 +1,290 @@
+INFO:     Will watch for changes in these directories: ['/workspaces/CICD2-LAB-5']
+INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+INFO:     Started reloader process [23032] using StatReload
+INFO:     Started server process [23047]
+INFO:     Waiting for application startup.
+2025-11-03 16:48:59,915 INFO sqlalchemy.engine.Engine BEGIN (implicit)
+2025-11-03 16:48:59,915 INFO sqlalchemy.engine.Engine COMMIT
+INFO:     Application startup complete.
+WARNING:  StatReload detected changes in 'tests/conftest.py'. Reloading...
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [23047]
+INFO:     Started server process [45147]
+INFO:     Waiting for application startup.
+2025-11-03 17:15:55,146 INFO sqlalchemy.engine.Engine BEGIN (implicit)
+2025-11-03 17:15:55,146 INFO sqlalchemy.engine.Engine COMMIT
+INFO:     Application startup complete.
+WARNING:  StatReload detected changes in 'tests/conftest.py'. Reloading...
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [45147]
+INFO:     Started server process [45208]
+INFO:     Waiting for application startup.
+2025-11-03 17:16:02,793 INFO sqlalchemy.engine.Engine BEGIN (implicit)
+2025-11-03 17:16:02,793 INFO sqlalchemy.engine.Engine COMMIT
+INFO:     Application startup complete.
+WARNING:  StatReload detected changes in 'tests/conftest.py'. Reloading...
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [45208]
+INFO:     Started server process [45233]
+INFO:     Waiting for application startup.
+2025-11-03 17:16:05,530 INFO sqlalchemy.engine.Engine BEGIN (implicit)
+2025-11-03 17:16:05,530 INFO sqlalchemy.engine.Engine COMMIT
+INFO:     Application startup complete.
+WARNING:  StatReload detected changes in 'tests/conftest.py'. Reloading...
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [45233]
+WARNING:  StatReload detected changes in 'tests/conftest.py'. Reloading...
+INFO:     Started server process [45249]
+INFO:     Waiting for application startup.
+2025-11-03 17:16:09,203 INFO sqlalchemy.engine.Engine BEGIN (implicit)
+2025-11-03 17:16:09,203 INFO sqlalchemy.engine.Engine COMMIT
+INFO:     Application startup complete.
+INFO:     Started server process [45261]
+INFO:     Waiting for application startup.
+2025-11-03 17:16:09,790 INFO sqlalchemy.engine.Engine BEGIN (implicit)
+2025-11-03 17:16:09,790 INFO sqlalchemy.engine.Engine COMMIT
+INFO:     Application startup complete.
+WARNING:  StatReload detected changes in 'tests/conftest.py'. Reloading...
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [45261]
+INFO:     Started server process [45371]
+INFO:     Waiting for application startup.
+2025-11-03 17:16:24,574 INFO sqlalchemy.engine.Engine BEGIN (implicit)
+2025-11-03 17:16:24,575 INFO sqlalchemy.engine.Engine COMMIT
+INFO:     Application startup complete.
+WARNING:  StatReload detected changes in 'tests/conftest.py'. Reloading...
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [45371]
+INFO:     Started server process [45390]
+INFO:     Waiting for application startup.
+2025-11-03 17:16:26,984 INFO sqlalchemy.engine.Engine BEGIN (implicit)
+2025-11-03 17:16:26,985 INFO sqlalchemy.engine.Engine COMMIT
+INFO:     Application startup complete.
+WARNING:  StatReload detected changes in 'tests/conftest.py'. Reloading...
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [45390]
+INFO:     Started server process [45444]
+INFO:     Waiting for application startup.
+2025-11-03 17:16:33,736 INFO sqlalchemy.engine.Engine BEGIN (implicit)
+2025-11-03 17:16:33,736 INFO sqlalchemy.engine.Engine COMMIT
+INFO:     Application startup complete.
+WARNING:  StatReload detected changes in 'tests/conftest.py'. Reloading...
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [45444]
+INFO:     Started server process [45453]
+INFO:     Waiting for application startup.
+2025-11-03 17:16:36,014 INFO sqlalchemy.engine.Engine BEGIN (implicit)
+2025-11-03 17:16:36,014 INFO sqlalchemy.engine.Engine COMMIT
+INFO:     Application startup complete.
+WARNING:  StatReload detected changes in 'tests/conftest.py'. Reloading...
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [45453]
+INFO:     Started server process [45467]
+INFO:     Waiting for application startup.
+2025-11-03 17:16:37,032 INFO sqlalchemy.engine.Engine BEGIN (implicit)
+2025-11-03 17:16:37,032 INFO sqlalchemy.engine.Engine COMMIT
+INFO:     Application startup complete.
+WARNING:  StatReload detected changes in 'tests/conftest.py'. Reloading...
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [45467]
+INFO:     Started server process [45480]
+INFO:     Waiting for application startup.
+2025-11-03 17:16:39,149 INFO sqlalchemy.engine.Engine BEGIN (implicit)
+2025-11-03 17:16:39,149 INFO sqlalchemy.engine.Engine COMMIT
+INFO:     Application startup complete.
+WARNING:  StatReload detected changes in 'tests/conftest.py'. Reloading...
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [45480]
+INFO:     Started server process [45485]
+INFO:     Waiting for application startup.
+2025-11-03 17:16:40,359 INFO sqlalchemy.engine.Engine BEGIN (implicit)
+2025-11-03 17:16:40,360 INFO sqlalchemy.engine.Engine COMMIT
+INFO:     Application startup complete.
+WARNING:  StatReload detected changes in 'tests/conftest.py'. Reloading...
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [45485]
+INFO:     Started server process [45527]
+INFO:     Waiting for application startup.
+2025-11-03 17:16:44,475 INFO sqlalchemy.engine.Engine BEGIN (implicit)
+2025-11-03 17:16:44,476 INFO sqlalchemy.engine.Engine COMMIT
+INFO:     Application startup complete.
+WARNING:  StatReload detected changes in 'tests/conftest.py'. Reloading...
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [45527]
+INFO:     Started server process [45536]
+INFO:     Waiting for application startup.
+2025-11-03 17:16:45,701 INFO sqlalchemy.engine.Engine BEGIN (implicit)
+2025-11-03 17:16:45,701 INFO sqlalchemy.engine.Engine COMMIT
+INFO:     Application startup complete.
+WARNING:  StatReload detected changes in 'tests/conftest.py'. Reloading...
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [45536]
+INFO:     Started server process [45551]
+INFO:     Waiting for application startup.
+2025-11-03 17:16:47,606 INFO sqlalchemy.engine.Engine BEGIN (implicit)
+2025-11-03 17:16:47,606 INFO sqlalchemy.engine.Engine COMMIT
+INFO:     Application startup complete.
+WARNING:  StatReload detected changes in 'tests/conftest.py'. Reloading...
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [45551]
+INFO:     Started server process [45611]
+INFO:     Waiting for application startup.
+2025-11-03 17:16:54,821 INFO sqlalchemy.engine.Engine BEGIN (implicit)
+2025-11-03 17:16:54,821 INFO sqlalchemy.engine.Engine COMMIT
+INFO:     Application startup complete.
+WARNING:  StatReload detected changes in 'tests/conftest.py'. Reloading...
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [45611]
+INFO:     Started server process [45678]
+INFO:     Waiting for application startup.
+2025-11-03 17:17:03,351 INFO sqlalchemy.engine.Engine BEGIN (implicit)
+2025-11-03 17:17:03,352 INFO sqlalchemy.engine.Engine COMMIT
+INFO:     Application startup complete.
+WARNING:  StatReload detected changes in 'tests/conftest.py'. Reloading...
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [45678]
+INFO:     Started server process [45692]
+INFO:     Waiting for application startup.
+2025-11-03 17:17:05,633 INFO sqlalchemy.engine.Engine BEGIN (implicit)
+2025-11-03 17:17:05,633 INFO sqlalchemy.engine.Engine COMMIT
+INFO:     Application startup complete.
+WARNING:  StatReload detected changes in 'tests/conftest.py'. Reloading...
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [45692]
+INFO:     Started server process [46799]
+INFO:     Waiting for application startup.
+2025-11-03 17:19:38,274 INFO sqlalchemy.engine.Engine BEGIN (implicit)
+2025-11-03 17:19:38,274 INFO sqlalchemy.engine.Engine COMMIT
+INFO:     Application startup complete.
+WARNING:  StatReload detected changes in 'tests/conftest.py'. Reloading...
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [46799]
+INFO:     Started server process [47229]
+INFO:     Waiting for application startup.
+2025-11-03 17:20:36,176 INFO sqlalchemy.engine.Engine BEGIN (implicit)
+2025-11-03 17:20:36,176 INFO sqlalchemy.engine.Engine COMMIT
+INFO:     Application startup complete.
+WARNING:  StatReload detected changes in 'app/schemas.py'. Reloading...
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [47229]
+INFO:     Started server process [58589]
+INFO:     Waiting for application startup.
+2025-11-03 17:39:18,049 INFO sqlalchemy.engine.Engine BEGIN (implicit)
+2025-11-03 17:39:18,049 INFO sqlalchemy.engine.Engine COMMIT
+INFO:     Application startup complete.
+WARNING:  StatReload detected changes in 'app/models.py'. Reloading...
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [58589]
+INFO:     Started server process [58669]
+INFO:     Waiting for application startup.
+2025-11-03 17:39:23,725 INFO sqlalchemy.engine.Engine BEGIN (implicit)
+2025-11-03 17:39:23,726 INFO sqlalchemy.engine.Engine PRAGMA main.table_info("users")
+2025-11-03 17:39:23,726 INFO sqlalchemy.engine.Engine [raw sql] ()
+2025-11-03 17:39:23,726 INFO sqlalchemy.engine.Engine PRAGMA main.table_info("projects")
+2025-11-03 17:39:23,727 INFO sqlalchemy.engine.Engine [raw sql] ()
+2025-11-03 17:39:23,727 INFO sqlalchemy.engine.Engine PRAGMA temp.table_info("projects")
+2025-11-03 17:39:23,727 INFO sqlalchemy.engine.Engine [raw sql] ()
+2025-11-03 17:39:23,727 INFO sqlalchemy.engine.Engine PRAGMA main.table_info("courses")
+2025-11-03 17:39:23,727 INFO sqlalchemy.engine.Engine [raw sql] ()
+2025-11-03 17:39:23,727 INFO sqlalchemy.engine.Engine PRAGMA temp.table_info("courses")
+2025-11-03 17:39:23,728 INFO sqlalchemy.engine.Engine [raw sql] ()
+2025-11-03 17:39:23,729 INFO sqlalchemy.engine.Engine 
+CREATE TABLE projects (
+	id INTEGER NOT NULL, 
+	name VARCHAR NOT NULL, 
+	description VARCHAR, 
+	owner_id INTEGER NOT NULL, 
+	PRIMARY KEY (id), 
+	FOREIGN KEY(owner_id) REFERENCES users (id) ON DELETE CASCADE
+)
+
+
+2025-11-03 17:39:23,729 INFO sqlalchemy.engine.Engine [no key 0.00019s] ()
+2025-11-03 17:39:23,733 INFO sqlalchemy.engine.Engine 
+CREATE TABLE courses (
+	id INTEGER NOT NULL, 
+	code VARCHAR NOT NULL, 
+	name VARCHAR NOT NULL, 
+	credits INTEGER NOT NULL, 
+	PRIMARY KEY (id), 
+	UNIQUE (code)
+)
+
+
+2025-11-03 17:39:23,733 INFO sqlalchemy.engine.Engine [no key 0.00023s] ()
+2025-11-03 17:39:23,736 INFO sqlalchemy.engine.Engine COMMIT
+INFO:     Application startup complete.
+WARNING:  StatReload detected changes in 'app/main.py'. Reloading...
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [58669]
+INFO:     Started server process [58823]
+INFO:     Waiting for application startup.
+2025-11-03 17:39:39,590 INFO sqlalchemy.engine.Engine BEGIN (implicit)
+2025-11-03 17:39:39,590 INFO sqlalchemy.engine.Engine PRAGMA main.table_info("users")
+2025-11-03 17:39:39,590 INFO sqlalchemy.engine.Engine [raw sql] ()
+2025-11-03 17:39:39,591 INFO sqlalchemy.engine.Engine PRAGMA main.table_info("projects")
+2025-11-03 17:39:39,591 INFO sqlalchemy.engine.Engine [raw sql] ()
+2025-11-03 17:39:39,591 INFO sqlalchemy.engine.Engine PRAGMA main.table_info("courses")
+2025-11-03 17:39:39,591 INFO sqlalchemy.engine.Engine [raw sql] ()
+2025-11-03 17:39:39,591 INFO sqlalchemy.engine.Engine COMMIT
+INFO:     Application startup complete.
+WARNING:  StatReload detected changes in 'app/main.py'. Reloading...
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [58823]
+2025-11-03 17:39:57,952 INFO sqlalchemy.engine.Engine BEGIN (implicit)
+2025-11-03 17:39:57,952 INFO sqlalchemy.engine.Engine PRAGMA main.table_info("users")
+2025-11-03 17:39:57,952 INFO sqlalchemy.engine.Engine [raw sql] ()
+2025-11-03 17:39:57,953 INFO sqlalchemy.engine.Engine PRAGMA main.table_info("projects")
+2025-11-03 17:39:57,953 INFO sqlalchemy.engine.Engine [raw sql] ()
+2025-11-03 17:39:57,953 INFO sqlalchemy.engine.Engine PRAGMA main.table_info("courses")
+2025-11-03 17:39:57,953 INFO sqlalchemy.engine.Engine [raw sql] ()
+2025-11-03 17:39:57,953 INFO sqlalchemy.engine.Engine COMMIT
+INFO:     Started server process [59022]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
